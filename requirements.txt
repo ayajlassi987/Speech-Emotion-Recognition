@@ -1,0 +1,24 @@
+# Speech Emotion Recognition — Requirements
+# Install with: pip install -r requirements.txt
+
+# Core audio
+librosa>=0.10.0
+soundfile>=0.12.1
+
+# Deep learning
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+
+# Data science
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.2
+
+# Utilities
+tqdm>=4.65.0
