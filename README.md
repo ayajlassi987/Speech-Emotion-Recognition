@@ -201,7 +201,7 @@ Final accuracy and weighted F1 across all three models on the held-out test set.
 
 | Model     | Accuracy | Weighted F1 | Parameters | Input |
 |-----------|----------|-------------|------------|-------|
-| CNN       | ~80%     | ~0.80       | ~2.1M      | Log-Mel 128×216 |
+| CNN       | ~65%     | ~0.65       | ~2.1M      | Log-Mel 128×216 |
 | CNN-LSTM  | ~87%     | ~0.87       | ~8.5M      | Log-Mel 128×216 |
 | **Wav2Vec2** | **~92%** | **~0.92** | ~95M     | Raw 16kHz waveform |
 
